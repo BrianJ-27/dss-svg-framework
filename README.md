@@ -24,7 +24,7 @@ The repo also includes `LP_2.html`, a full **Bootstrap 5** landing page ("Cultur
 | Layer | Used for |
 | --- | --- |
 | **Inline SVG** | The six-part circular framework, with each region as its own `<path>` |
-| **CSS3** | Hover fills, `@keyframes` (fadeIn, fadeOut, pulse-sideways), responsive layout from 768px up, `@font-face` brand fonts |
+| **CSS3** | Hover fills, `@keyframes` (fadeIn, fadeOut, pulse-sideways), responsive layout from 768px up, brand-style type from Google Fonts (Albert Sans and Crimson Pro) |
 | **Vanilla JavaScript (ES6)** | Click handling, state reset and region switching |
 | **Bootstrap 5** | Layout for the companion landing page (`LP_2.html`) |
 
@@ -58,8 +58,7 @@ The SVG scales with its container. From 768px up, the layout moves to a side-by-
 dss-svg-framework/
 ├── index.html   # The interactive SVG module (markup, styles and script)
 ├── LP_2.html    # Companion Bootstrap 5 landing page
-├── images/      # Page imagery and icons
-└── fonts/       # Brand typeface files
+└── images/      # Page imagery and icons
 ```
 
 ## Run it locally
